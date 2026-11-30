@@ -41,7 +41,7 @@ const projectData: Record<string, ProjectData> = {
   },
   overtake: {
     thumbnail: overtakeThumb,
-    gallery: [],
+    youtubeUrl: "https://youtu.be/KAQIhEN_zj0",
     engineKey: "project_overtake_engine",
     roleKey: "project_overtake_role",
     focusKey: "project_overtake_focus",
