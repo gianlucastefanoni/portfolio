@@ -8,6 +8,8 @@ import PolarAnimState from "../../../assets/game/polar/PolarAnimState.png";
 import tankThumb from "../../../assets/game/tank/tank-thumb.png";
 import antsThumb from "../../../assets/game/projectAnts/KeyArt_1.png";
 import TankGameplay from "../../../assets/game/tank/TankGameplay.mp4";
+import overtakeGameplay from "../../../assets/game/overtake/Overtake5.mp4";
+import overtakeThumb from "../../../assets/game/overtake/Overtake-thumb.jpg";
 
 type Props = {
   id: string;
@@ -37,6 +39,14 @@ const projectData: Record<string, ProjectData> = {
     focusKey: "project_ants_focus",
     statusKey: "project_ants_status",
   },
+  overtake: {
+    thumbnail: overtakeThumb,
+    gallery: [overtakeGameplay],
+    engineKey: "project_overtake_engine",
+    roleKey: "project_overtake_role",
+    focusKey: "project_overtake_focus",
+    statusKey: "project_overtake_status",
+  }, 
   polar: {
     thumbnail: polarThumb,
     gallery: [PolarGameplay, Bridge, PolarAnimState],

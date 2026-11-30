@@ -3,7 +3,7 @@ import { ProjectCard } from "./ProjectCard";
 import { useTranslation } from "../../../i18n/useTranslation";
 import "../../../App.css";
 
-const projectIds = ["ants", "polar", "tank"];
+const projectIds = ["ants", "overtake", "polar", "tank"];
 
 export const GameProjects = forwardRef<HTMLElement>((_, ref) => {
   const { t } = useTranslation();
